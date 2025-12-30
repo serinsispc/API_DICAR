@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_DICAR", "API_DICAR\API_DICAR.csproj", "{2D80789C-D92B-476B-B52D-9DD7F6FFE29C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{32CAA53B-6202-4DAD-A985-512E9EC337EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D80789C-D92B-476B-B52D-9DD7F6FFE29C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D80789C-D92B-476B-B52D-9DD7F6FFE29C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D80789C-D92B-476B-B52D-9DD7F6FFE29C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D80789C-D92B-476B-B52D-9DD7F6FFE29C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32CAA53B-6202-4DAD-A985-512E9EC337EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32CAA53B-6202-4DAD-A985-512E9EC337EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32CAA53B-6202-4DAD-A985-512E9EC337EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32CAA53B-6202-4DAD-A985-512E9EC337EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02FF5A80-10F0-4392-A743-4F47945A0AA7}
+	EndGlobalSection
+EndGlobal
